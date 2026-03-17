@@ -1,0 +1,5 @@
+perfil_bot/
+sessao_record.json
+*.png
+*.log
+__pycache__/
